@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login Visual Demo</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #050505;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.wall {
+  position: absolute;
+  inset: -100px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  transform: rotate(-8deg) scale(1.1);
+}
+
+.game {
+  height: 200px;
+  border: 2px solid #203e51;
+  border-radius: 12px;
+  background:
+    linear-gradient(140deg,#174f78,#25204b,#9c4939);
+}
+
+.game:nth-child(3n) {
+  background: linear-gradient(140deg,#a63b49,#253d79,#17172c);
+}
+
+.game:nth-child(2n) {
+  background: linear-gradient(140deg,#e0a23d,#286c83,#252044);
+}
+
+.dark {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.72);
+}
+
+.content {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(435px, 85%);
+  text-align: center;
+}
+
+.logo {
+  font-size: 68px;
+  font-weight: 900;
+  letter-spacing: -4px;
+  margin-bottom: 75px;
+}
+
+.demo {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #ddd;
+  margin-top: -65px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  height: 45px;
+  background: #171719;
+  border: 1px solid #363636;
+  border-radius: 9px;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+button {
+  width: 100%;
+  height: 60px;
+  border-radius: 12px;
+  font-size: 18px;
+  margin-bottom: 30px;
+  cursor: default;
+}
+
+.signin {
+  background: #aaa;
+  color: #333;
+  border: none;
+  opacity: .8;
+}
+
+.option {
+  color: white;
+  background: rgba(0,0,0,.3);
+  border: 1.5px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wall">
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+  <div class="game"></div>
+</div>
+
+<div class="dark"></div>
+
+<div class="content">
+  <div class="logo">ROBLOX</div>
+  <div class="demo">LOGIN</div>
+
+  <input placeholder="Username" disabled>
+
+  <input placeholder="Password" disabled>
+
+  <button class="signin" disabled>Sign In</button>
+
+  <button class="option" disabled>
+    Email Me a One-Time Code
+  </button>
+
+  <button class="option" disabled>
+    Quick Sign-in
+  </button>
+
+  <button class="option" disabled>
+    Other sign-in options
+  </button>
+</div>
+
+</body>
+</html>
+
